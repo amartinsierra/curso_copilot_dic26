@@ -8,7 +8,7 @@ public class CalculosServiceImpl implements CalculosService {
 	public int totalMayores(int n, List<Integer> lista) {
 		int total = 0;
 		for (Integer numero : lista) {
-			if (numero > n) {
+			if (numero > n {
 				total++;
 			}
 		}
@@ -19,7 +19,7 @@ public class CalculosServiceImpl implements CalculosService {
 	public List<Integer> menoresQue(int n, List<Integer> lista) {
 		// Implementación del método menoresQue con programación funcional
 		return lista.stream()
-				.filter(numero -> numero < n)
+				.filter(numero - numero < n)
 				.toList();
 	}
 
