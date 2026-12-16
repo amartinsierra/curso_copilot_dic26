@@ -1,0 +1,61 @@
+{
+  "servers": {
+    "io.github.github/github-mcp-server": {
+      "type": "http",
+      "url": "https://api.githubcopilot.com/mcp/",
+      "requestInit": {
+        "headers": {}
+      },
+      "x-metadata": {
+        "registry": {
+          "api": {
+            "baseUrl": "https://api.mcp.github.com",
+            "version": "v0.1"
+          },
+          "mcpServer": {
+            "name": "io.github.github/github-mcp-server",
+            "version": "1.0.3"
+          }
+        }
+      }
+    },
+    "dbhub": {
+      "type": "stdio",
+      "command": "cmd",
+      "args": [
+        "/c",
+        "npx -y @bytebase/dbhub --dsn mysql://root:root@localhost:3307/centralpedidos"
+      ]
+    },
+ "playwright": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@playwright/mcp@latest"
+      ]
+    },
+"alumnos": {
+           "type":"stdio",
+           "command": "node",
+           "args": [
+                "C:/cursos/curso_copilot_backend_tragsa_dic_2026/repositorio/servidor_mcp/server.js"
+          ]
+       },
+
+"dbhubmulti": {
+    "type": "stdio",
+    "command": "cmd",
+    "args": [
+        "/c",
+        "npx",
+        "-y",
+        "@bytebase/dbhub@latest",
+        "--transport",
+        "stdio",
+        "--config",
+        "C:/mcp/dbhub.toml"
+    ]
+}
+  }
+}
